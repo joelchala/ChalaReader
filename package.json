@@ -1,24 +1,26 @@
 {
-  "name": "chalareader",
-  "version": "1.0.0",
-  "description": "Modo lectura limpio y privado con Shadow DOM, temas visuales, exportación a Markdown, PDF y guardado offline (Manifest V3)",
-  "type": "module",
-  "scripts": {
-    "assets": "node tools/generate-assets.mjs",
-    "build": "node tools/make-mv3.mjs",
-    "test": "node tests/verify.mjs"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/joelchala/ChalaReader.git"
-  },
-  "author": "Joel Chala",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/joelchala/ChalaReader/issues"
-  },
-  "homepage": "https://github.com/joelchala/ChalaReader#readme",
-  "engines": {
-    "node": ">=22"
-  }
+    "name":  "chalareader",
+    "version":  "1.0.0",
+    "description":  "Modo lectura limpio y privado con Shadow DOM, temas visuales, exportación a Markdown, PDF y guardado offline (Manifest V3)",
+    "type":  "module",
+    "scripts":  {
+                    "icons":  "node tools/generate-assets.mjs",
+                    "test":  "node tests/verify.mjs",
+                    "build":  "node tools/make-mv3.mjs",
+                    "clean":  "node -e \"import(\u0027node:fs\u0027).then(fs =\u003e { fs.rmSync(\u0027dist/build\u0027, { recursive: true, force: true }); fs.rmSync(\u0027store/paquetes\u0027, { recursive: true, force: true }); })\"",
+                    "assets":  "node tools/generate-assets.mjs"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/joelchala/ChalaReader.git"
+                   },
+    "author":  "Joel Chala",
+    "license":  "MIT",
+    "bugs":  {
+                 "url":  "https://github.com/joelchala/ChalaReader/issues"
+             },
+    "homepage":  "https://github.com/joelchala/ChalaReader#readme",
+    "engines":  {
+                    "node":  "\u003e=22"
+                }
 }
