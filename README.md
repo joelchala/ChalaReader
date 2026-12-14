@@ -19,7 +19,7 @@ ChalaReader elimina anuncios, barras laterales, popups y ruido visual con un sol
 - **Autor y mantenimiento:** Joel Chala ([info@chaladev.site](mailto:info@chaladev.site))
 - **Licencia:** [MIT](LICENSE.txt)
 - **Privacidad:** [no recopila ningún dato](PRIVACY.md) · [chaladev.site/#privacidad](https://chaladev.site/#privacidad)
-- **Tiendas:** Microsoft Edge Add-ons *(en revisión)* · Mozilla Firefox Add-ons / AMO (`chalareader`, *en revisión*) · [Opera Add-ons](https://addons.opera.com/developer/) *(en preparación)* · Chrome Web Store *(pendiente de cupo)*
+- **Tiendas** (estado al 14/12/2026): [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/chalareader/llnnfldggaifiiklbbmdamjimongmgkf) (publicada, `1.0.0`) · [Mozilla Firefox Add-ons](https://addons.mozilla.org/firefox/addon/chalareader/) (publicada, `1.0.0`) · [Opera Add-ons](https://addons.opera.com/developer/) *(`1.0.0` enviada, en moderación)* · Chrome Web Store *(sin enviar (cupo de la cuenta lleno))*
 
 ## Características
 
